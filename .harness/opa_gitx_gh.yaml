@@ -1,0 +1,19 @@
+pipeline:
+  name: opa_gitx_gh
+  identifier: opa_gitx_gh
+  projectIdentifier: ayushlab
+  orgIdentifier: ayushtestorg
+  stages:
+    - stage:
+        name: s1
+        identifier: s1
+        type: Custom
+        spec:
+          execution:
+            steps:
+              - step:
+                  type: Wait
+                  name: allowed_wait
+                  identifier: allowed_wait
+                  spec:
+                    duration: 10s
