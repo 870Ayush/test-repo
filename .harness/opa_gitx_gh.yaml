@@ -13,7 +13,7 @@ pipeline:
             steps:
               - step:
                   type: Wait
-                  name: allowed_wait
-                  identifier: allowed_wait
+                  name: forbidden_wait
+                  identifier: forbidden_wait
                   spec:
                     duration: 10s
